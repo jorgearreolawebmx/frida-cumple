@@ -88,7 +88,7 @@ window.FRIDA = {
     "telefono": "961 380 5924",
     "web": "https://invitaxalapa.jorge-arreola-fotografia.com/#invitaciones"
   },
-  "musica": "assets/cancion.mp3",
+  "musica": "assets/cancion.mp3?v=indie1",
   "familia": [
     {
       "intro": "Te invitan con mucho cariño",
